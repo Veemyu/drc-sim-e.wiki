@@ -1,0 +1,26 @@
+# Dependencies
+
+`sudo apt install libssl-dev libnl-genl-3-dev gcc make`
+
+`sudo pacman -S openssl libnl gcc make`
+
+# Get source
+
+`git clone --recursive https://github.com/alinach120602/drc-hostap-e`
+
+# Modify Config
+
+```
+cd drc-hostap/wpa_supplicant && \
+cp ../conf/wpa_supplicant.config ./.config
+```
+
+# Make
+
+`make`
+
+# Install
+```
+cp wpa_supplicant /usr/local/bin/wpa_supplicant_drc && \
+cp wpa_cli /usr/local/bin/wpa_cli_drc
+```

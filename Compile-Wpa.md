@@ -21,6 +21,6 @@ cp ../conf/wpa_supplicant.config ./.config
 
 # Install
 ```
-cp wpa_supplicant /usr/local/bin/wpa_supplicant_drc && \
-cp wpa_cli /usr/local/bin/wpa_cli_drc
+sudo cp wpa_supplicant /usr/local/bin/wpa_supplicant_drc && \
+sudo cp wpa_cli /usr/local/bin/wpa_cli_drc
 ```

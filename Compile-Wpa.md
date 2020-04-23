@@ -11,7 +11,7 @@
 # Modify Config
 
 ```
-cd drc-hostap/wpa_supplicant && \
+cd drc-hostap-e/wpa_supplicant && \
 cp ../conf/wpa_supplicant.config ./.config
 ```
 

@@ -19,7 +19,7 @@ See [its repo](https://github.com/alinach120602/drc-sim-c-e#building) for build 
 ```
 sudo pacman -S \
 python3 python-pip libffi zlib libjpeg-turbo net-tools wireless_tools systemd-sysvcompat ffmpeg util-linux dhclient tk \
-pkgconf cmake make gcc openssl libnl
+pkgconf cmake make gcc openssl libnl ethtool
 ```
 
 ```

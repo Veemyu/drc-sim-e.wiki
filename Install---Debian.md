@@ -19,7 +19,7 @@ See [its repo](https://github.com/alinach120602/drc-sim-c-e#building) for build 
 ```
 apt install \
 python3 python3-dev python3-pip libffi-dev zlib1g-dev libjpeg-dev net-tools wireless-tools sysvinit-utils \
-psmisc libavcodec-dev libswscale-dev rfkill isc-dhcp-client ifmetric python-tk cmake rfkill isc-dhcp-client pkg-config python3-tk
+psmisc libavcodec-dev libswscale-dev rfkill isc-dhcp-client ifmetric python-tk cmake rfkill isc-dhcp-client pkg-config python3-tk ethtool
 ```
 
 # Getting drc-sim

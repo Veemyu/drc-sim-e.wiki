@@ -1,4 +1,4 @@
-Welcome to the drc-sim wiki!
+Welcome to the drc-sim-e wiki!
 
 Drc-sim allows you to connect to a Wii U, receive video, and send input.
 

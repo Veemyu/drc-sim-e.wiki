@@ -1,8 +1,8 @@
 # Dependencies
-Debian / Ubuntu (apt Package Manager)
+Debian / Ubuntu (apt Package Manager)\
 `sudo apt install libssl-dev libnl-genl-3-dev gcc make`
 
-Arch Linux (pacman Package Manager)
+Arch Linux (pacman Package Manager)\
 `sudo pacman -S openssl libnl gcc make`
 
 # Get source

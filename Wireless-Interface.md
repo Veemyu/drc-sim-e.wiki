@@ -10,7 +10,7 @@ The system should have the proper drivers installed before attempting to [[run|c
 # Compatible Wifi Chips
 
 - Broadcom BCM 4321 - [Confirmed Working](https://www.youtube.com/watch?v=Gwt3CbbNloc)
-
+- Atheros AR5B22 (AR9462) mPCIe
 ## Untested
 
 - [List of rt2800 devices](https://wiki.debian.org/rt2800usb) - These might work.

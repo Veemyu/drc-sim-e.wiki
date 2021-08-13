@@ -9,7 +9,8 @@ The system should have the proper drivers installed before attempting to [[run|c
 
 # Compatible Wifi Chips
 
-- Broadcom BCM 4321 - [Confirmed Working](https://www.youtube.com/watch?v=Gwt3CbbNloc)
+- Intel AX200/AX201 WiFi 6 m.2 Fully Working
+- Broadcom BCM 4321 mPCIe - [Confirmed Working](https://www.youtube.com/watch?v=Gwt3CbbNloc)
 - Atheros AR5B22 (AR9462) mPCIe
 ## Untested
 
